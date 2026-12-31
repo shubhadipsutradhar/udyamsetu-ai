@@ -1,0 +1,12 @@
+flowchart LR
+ B["Browser: English / Bengali / Hindi workspace"] -->|task + language + profile + consent| A["Node.js API: validation, origin, limits, optional auth"]
+ B <-->|local state| L["Browser localStorage"]
+ A --> F["Deterministic financial calculations"]
+ A --> R["Keyword retrieval: 5 curated official resources"]
+ F --> G["Prompt assembly + guardrails"]
+ R --> G
+ G -->|consent and key| M["Gemini REST API"]
+ G -->|otherwise or failure| T["Deterministic translated template"]
+ M --> O["Plain-text response + mode + official links"]
+ T --> O
+ O --> B

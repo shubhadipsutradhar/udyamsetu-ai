@@ -1,0 +1,21 @@
+# GHCI 2027 Round 2 | Demo script
+**Target duration: 4:15.** Record 1080p, 30 fps, MP4 or WEBM, with clear narration. Use approximately 2 Mbps video + 128 kbps audio (about 68 MB for 4:15; verify under 100 MB). Use the fictional sample profile. Close unrelated tabs and never show the API key. Set up live Gemini before recording; verify the live label. If unavailable, explicitly describe template mode and do not claim a live AI demonstration.
+
+| Time | On screen | Narration |
+|---|---|---|
+| 0:00–0:30 | Home, sample profile, checklist | “Imagine a first-time entrepreneur in Siliguri who has ten thousand rupees and an idea for homemade snack packs, but no mentor to help her test it. UdyamSetu AI is our response to Founder's Edge. The workspace brings practical steps, financial checks, official resources and a business co-founder together. This is a fictional example, not evidence of a real operating business.” |
+| 0:30–1:05 | Business profile; highlight town, customer, budget and price | “The founder enters only business information. Here the target is students and office workers. We have assumed an eighty-rupee selling price, forty-five rupees in variable costs and fifteen hundred rupees in monthly fixed costs. These are editable assumptions. The profile is saved locally on the device.” |
+| 1:05–1:50 | Idea Lab; tick consent; generate; point to mode and references; switch Bengali and regenerate | “The Idea Lab turns these details into actions: speak to potential buyers, compare competitors and collect non-binding expressions of interest before spending money. The visible response label tells us whether Gemini generated it or whether we are in template mode. Our retrieval layer gives the model curated official sources, not invented local market data. I can change the interface to Bengali, and the advice is returned in Bengali. Hindi is also available. The founder can read the answer aloud if a suitable browser voice is available.” |
+| 1:50–2:30 | Money Check; show ₹35 and 43 units; change price to 30 and save, restore 80 | “Rather than asking a language model to calculate the numbers, our calculator produces a contribution of thirty-five rupees and a break-even point of forty-three units. With one hundred units, the estimated monthly profit is two thousand rupees before taxes and unforeseen costs. If the selling price drops below the variable cost, the screen flags the risk. This lets a founder rethink the plan before spending.” |
+| 2:30–3:00 | Support Finder; filter food, open official resource or point to link | “The founder can filter official support and compliance resources. For example, FoSCoS helps a food-business owner check relevant registration or licensing. myScheme helps discover government schemes. UdyamSetu does not assert eligibility, approve loans or submit registrations. The founder verifies the requirements on the official portal.” |
+| 3:00–3:35 | Business Studio; generate pitch and message; decrement stock | “The studio creates a draft pitch and customer message that a founder can edit after downloading. A simple inventory tracker helps record stock. Selling one item reduces the local stock count. These are working prototype features; a public storefront, payments and automatic applications are future work.” |
+| 3:35–4:15 | AI Co-founder question, result, then home and check off task | “The co-founder uses the profile and question with consent, so advice remains relevant. We keep the API key on the server, validate input, rate-limit requests and avoid requiring personal identifiers. The founder stays in control. Our next step is a multilingual pilot with self-help groups, measuring task completion and the accuracy of advice. We aim to reduce the cost of getting practical guidance, before a founder invests money. Thank you.” |
+
+## Recording checklist
+- [ ] Run npm test and start the app. Check all tabs in your browser.
+- [ ] Confirm Gemini live output with a test prompt (no key visible).
+- [ ] Test Bengali font rendering and any speech feature before showing it.
+- [ ] If offline, explicitly label the output as template mode.
+- [ ] Reset sample data; rehearse; record 3–5 minutes.
+- [ ] Play back the full video, check audio and size (<100 MB).
+- [ ] Upload PDF, video and actual GitHub repository URL.
