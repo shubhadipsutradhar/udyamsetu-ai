@@ -5,7 +5,7 @@ UdyamSetu helps a first-time or small-town founder move from an idea to a concre
 
 ## Quick start (Windows, macOS or Linux)
 1. Install Node.js 22 or newer from https://nodejs.org/.
-2. Extract the ZIP and open a terminal in the `UdyamSetu-AI` folder.
+2. Clone this repository (`git clone https://github.com/shubhadipsutradhar/udyamsetu-ai.git`) or download the ZIP from Code → Download ZIP. Open a terminal in the project folder.
 3. Run `npm start` (no dependencies to install).
 4. Open **http://127.0.0.1:3000** in Chrome or Edge.
 5. Run `npm test` to run the included Node tests.
@@ -45,17 +45,11 @@ Browser (HTML/CSS/ES modules) sends a validated profile, task, language, optiona
 ## Privacy and security
 No identifiers are required. Do not enter Aadhaar, PAN, email, bank information or personal contact data. A basic pattern filter blocks some such values before API calls; it is not comprehensive. The server has no persistent prompt database or raw request logging. Browser storage is not encrypted and may be visible on a shared device. Reset deletes the demo workspace locally (sample is restored). A consenting live request transmits business profile, query, computed metrics and curated source summaries to Gemini, subject to provider terms. Browser voice services may separately process audio. Use text if privacy is important. Key stays on server; .env is ignored. CSP, output escaping, request body limits, JSON-only API, origin check, rate limit and optional Basic Auth are implemented. Default server binds localhost. For a public deployment set a strong APP_PASSWORD, expose only over HTTPS, use per-user auth and tenant isolation, configure quotas, audit logs without PII, threat-test, and rotate secrets. Basic Auth is a demo access gate, not production identity management.
 
-## GitHub submission
-Create a new empty repository named `udyamsetu-ai`. In the extracted source directory:
-```sh
-git init
-git add .
-git commit -m "GHCI 2027 Round 2 prototype"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/udyamsetu-ai.git
-git push -u origin main
-```
-Check the repository contains README and source but no .env. Submit the resulting repo URL, PDF, and recorded 3–5 minute MP4/WEBM (max 100 MB). No repository has been created automatically.
+## GHCI 2027 Round 2 submission
+
+Public source repository: https://github.com/shubhadipsutradhar/udyamsetu-ai
+
+The presentation, architecture diagram, demonstration script and test checklist are in [docs/](docs/). The repository does not include a private .env or API key. The live Gemini demonstration requires your own key and a successful API smoke test. The video recording and competition portal submission are separate tasks.
 
 ## Proposed scale plan and evaluation
 Pilot with local self-help groups and college entrepreneurship cells. Use consented task-completion studies with English/Bengali/Hindi participants. Measure time to first actionable plan, correct break-even calculation, task completion, source click-through, comprehension and hallucinated eligibility claims; disaggregate by language. No outcome metrics are claimed. Add PostgreSQL with tenant-scoped access, refreshable official-source index with dates, model cache only for non-sensitive public context, queue/concurrency budgets, human review and multilingual feedback. Enable mentor referrals and a public catalog only after pilots.
