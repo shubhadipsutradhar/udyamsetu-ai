@@ -1,0 +1,1 @@
+{"name":"udyamsetu-ai","version":"1.0.0","private":true,"description":"GHCI 2027 Founder's Edge prototype","type":"module","scripts":{"start":"node --env-file-if-exists=.env server.mjs","test":"node --test tests/*.test.mjs"},"engines":{"node":">=22"}}
